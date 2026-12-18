@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <ImageView
+            android:layout_width="120dp"
+            android:layout_height="120dp"
+            android:layout_gravity="center_horizontal"
+            android:contentDescription="Student portrait"
+            android:scaleType="centerCrop"
+            android:src="@drawable/student_photo" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="14dp"
+            android:text="Nur Dini Afiqah Binti Sazali"
+            android:textSize="18sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Student ID: UiTM ICT602 Student" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Course: ICT602 - Mobile Technology" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:text="Copyright 2026 Nur Dini Afiqah Binti Sazali. All rights reserved." />
+
+        <TextView
+            android:id="@+id/tvGithubUrl"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:text="https://github.com/wattwise-ict602/WattWiseICT602"
+            android:textColor="#0F766E"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:text="How to Use:\n1. Pick a month (Jan-Dec).\n2. Enter electricity units (1-1000 kWh).\n3. Adjust rebate slider (0-5%).\n4. Tap Calculate &amp; Save to see Total Charges and Final Cost.\n5. Open History to view Month and Final Cost, then tap any row to edit or delete." />
+    </LinearLayout>
+</ScrollView>
